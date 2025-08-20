@@ -1,0 +1,19 @@
+.media-query(@tablet-breakpoint, {
+    .container {
+        max-width: @container-width-tablet;
+    }
+
+    .products {
+        .grid-layout(2, 3%, 4%);
+    }
+});
+
+.media-query(@mobile-breakpoint, {
+    .products {
+        display: block;
+    }
+
+    .product-item  {
+        margin-bottom: @spacing-xlarge;
+    }
+});

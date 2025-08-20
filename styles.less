@@ -1,0 +1,49 @@
+@import "variables.less";
+@import "mixins.less";
+@import "components/header.less";
+@import "components/products.less";
+@import "components/responsive.less";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: @font-family;
+}
+
+body {
+    background-color: @background-color;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    max-width: @container-width;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@tablet: @breakpoints[tablet];
+@mobile: @breakpoints[mobile];
+
+.respond-to(@tablet, {
+    .container {
+        max-width: @container-width-tablet;
+    }
+
+    .products {
+        .grid-layout(2, 3%, 4%);
+    }
+});
+
+.respond-to(@mobile, {
+    .products {
+        display: block;
+    }
+
+    .product-item  {
+        margin-bottom: @spacing-xlarge;
+    }
+});

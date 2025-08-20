@@ -1,0 +1,25 @@
+header {
+    background-color: @primary-color;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    .container {
+        .flex-container();
+        padding: @spacing-medium 0;
+    }
+}
+
+.menu {
+    .flex-container(flex-start, center);
+    
+    li {
+        font-weight: bold;
+        margin-left: @spacing-large;
+        
+        a {
+            color: @text-color;
+            text-decoration: none;
+        }
+    }
+}
